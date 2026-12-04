@@ -49,18 +49,6 @@ class DocumentEditor {
     }
 }
 
-// documentElements =
-// [
-// "Jagrata Deb",
-// "Software Engineer",
-// "Details...",
-// "/desktop/img/profilepic.png",
-// ]
-
-// String
-// renderedDocument = "Jagrata Deb/nSoftware
-// Engineer/nDetails.../n/n/desktop/img/profilepic.png/n"
-
 class BadDesign {
     public static void main(String[] args) {
         DocumentEditor document = new DocumentEditor();
