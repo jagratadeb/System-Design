@@ -39,7 +39,7 @@ class DocumentEditor {
 
     public void saveToFile() {
         try {
-            FileWriter writer = new FileWriter("document.txt");
+            FileWriter writer = new FileWriter("badDesign.txt");
             writer.write(renderDocument());
             writer.close();
             System.out.println("Saved to file!");

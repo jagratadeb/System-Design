@@ -54,7 +54,7 @@ class FileStorage implements Persistence {
     @Override
     public void save(String data) {
         try {
-            FileWriter writer = new FileWriter("document.txt");
+            FileWriter writer = new FileWriter("goodDesign.txt");
             writer.write(data);
             writer.close();
             System.out.println("Document saved to document.txt");
