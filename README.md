@@ -39,7 +39,33 @@ learning **low-level design** and **system design** concepts.
 ## 🗂️ Repository Structure
 
 ```text
-To be given once the repository is completed and organized.
+System-Design/
+
+├── 01_introduction/
+
+├── 02_oop_fundamentals/
+    ├── 01_abstraction/
+    ├── 02_encapsulation/
+    ├── 03_inheritance/
+    └── 04_polymorphism/
+
+├── 03_uml_and_modeling/
+    ├── 01_class_diagrams/
+    ├── 02_sequence_diagrams/
+    ├── 03_activity_diagrams/
+    └── 04_use_case_diagrams/
+
+├── 04_solid_principles/
+    ├── 01_srp/
+    ├── 02_ocp/
+    ├── 03_lsp/
+    ├── 04_isp/
+    └── 05_dip/
+
+├── 05_design_patterns/
+    ├── 01_strategy_pattern/
+
+├── Designs/
 ```
 
 Folders are added and expanded as each topic is explored.
